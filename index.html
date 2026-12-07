@@ -1609,7 +1609,7 @@
   const embedded = document.getElementById("embedded-videos");
   const pageKey = window.location.href.split("#")[0] + "::" + (embedded.dataset.revision || "source") + "::";
   const embeddedVideo = /^data:video\/(mp4|webm);base64,/;
-  const siteVideo = /^\.\/media\/video-[1-4]\.(mp4|webm)$/;
+  const siteVideo = /^\.\/(?:media\/)?video-[1-4]\.(mp4|webm)$/;
 
   let mode = "loading";
   let database;
